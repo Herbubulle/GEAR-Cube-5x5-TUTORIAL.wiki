@@ -28,9 +28,9 @@ You can easily solve it by using this algorithm: [ALGORITHM] by facing: FRONT La
 [Replace w/ image later]
 	1
 2		3	TOP
-4
-----------------
-5
+        4
+
+        5
 6		7	FRONT
 	8
 
